@@ -1,0 +1,15 @@
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# PyInstaller build outputs (distributed via GitHub Releases)
+build/
+dist/
+SwitchPro2Driver.spec
+
+# Local runtime config & logs
+config.json
+crash.log
